@@ -1,0 +1,1 @@
+PubViewer.Document.Settings = {"appIdentifier":"B31E743D46494E119A27FEFA3B9A84AE","appName":"ཨཔ་སྟག་དང་ཨམ་ཅུངམ་བྱི་ལི།","backgroundColor":"#EFEEE8","facingPagesInLandscape":false,"lockOrientation":false,"restoreLatestPage":true};

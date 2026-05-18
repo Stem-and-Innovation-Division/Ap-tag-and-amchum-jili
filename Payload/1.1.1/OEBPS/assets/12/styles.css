@@ -1,0 +1,539 @@
+div.SCContent {
+	overflow-x: hidden;
+	overflow-y: hidden;
+}
+
+.SCAnimation canvas {
+	/*
+	-ms-transform: scale(0.5);
+	-moz-transform: scale(0.5);
+	-webkit-transform: scale(0.5);
+	transform: scale(0.5);
+	-ms-transform-origin: 0px 0px;
+	-moz-transform-origin: 0px 0px;
+	-webkit-transform-origin: 0px 0px;
+	transform-origin: 0px 0px;
+	*/
+	pointer-events: none;
+}
+
+
+div#obj3421 {
+position: absolute;
+overflow: hidden;
+top: 694px;
+left: 234px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 6;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj3421_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj3418 {
+position: absolute;
+overflow: hidden;
+top: 696px;
+left: 782px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 5;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj3418_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj3409 {
+position: absolute;
+overflow: hidden;
+top: 697px;
+left: 972px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 3;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj3409_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj3402 {
+position: absolute;
+overflow: hidden;
+top: 697px;
+left: 972px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 2;
+display:none;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj3402_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj3415 {
+position: absolute;
+overflow: hidden;
+top: 695px;
+left: 877px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 4;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj3415_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj3399 {
+position: absolute;
+overflow: hidden;
+top: 696px;
+left: 1069px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 1;
+display:block;
+pointer-events: auto;
+-webkit-transform: rotate(178.4725deg);
+-moz-transform: rotate(178.4725deg);
+transform: rotate(178.4725deg);
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj3399_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+
+div#obj3424 {
+position: absolute;
+overflow: visible;
+top: 28px;
+left: 313px;
+width: 523px;
+height: 123px;
+opacity: 1;
+z-index: 7;
+display:block;
+pointer-events: auto;
+user-select: text;  
+-moz-user-select: text;
+-webkit-user-select: text;
+-ms-user-select: text;
+
+}
+div#obj3424_content {
+}
+
+
+
+div#obj3397 {
+position: absolute;
+overflow: hidden;
+top: 688px;
+left: 0px;
+width: 1366px;
+height: 78px;
+opacity: 1;
+z-index: 0;
+display:block;
+pointer-events: none;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+background-image: none;
+border-color: #000000;
+border-width: 1px;
+border-style: solid;
+border-radius: 8px;
+-moz-border-radius: 8px;
+-webkit-border-radius: 8px;
+background-color: #060606;
+background-repeat: repeat;
+}
+#obj3449 {
+position: absolute;
+overflow: hidden;
+top: 366px;
+left: 967px;
+width: 365px;
+height: 323px;
+opacity: 1;
+z-index: 9;
+display:none;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+background-color: #000000;
+}
+
+
+div#obj3431 {
+	position: absolute;
+overflow: hidden;
+top: 130px;
+left: 32px;
+width: 940px;
+height: 544px;
+opacity: 1;
+z-index: 8;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+	font-family:"DDC_Uchen";
+	font-size:30px;
+	text-align:left;
+	border-color: #000000;
+	border-width: 0px;
+	border-style: solid;
+	border-radius: 8px;
+	-moz-border-radius: 8px;
+	-webkit-border-radius: 8px;
+	background-color: rgba(255,255,255,0.8666667);
+}
+div#obj3431 h2 {
+	font-size: 1em;
+}
+div#obj3431 h2.title {
+  display: none;
+}
+div#obj3431 .chapter_label {
+  font-family:inherit;
+  font-size:0px; 
+  color: #000000;
+}
+div#obj3431 .chapter_number {
+  display: none;
+  text-align:center; 
+  padding-left: 0px; 
+  padding-right: 10px;
+}
+div#obj3431 .counter {
+  font-family:inherit;
+  font-size:0px; 
+  color: #000000;
+}
+div#obj3431 .practice {
+	position: absolute;
+	top: 0px;
+	width: 940px;
+	height: 544px;
+}
+div#obj3431 .practicediv{
+	margin: 16px;
+	width: 908px;
+	height: 528px;
+}
+div#obj3431 .practice > header{
+	display:none;
+}
+div#obj3431 .practicelist{
+	padding:0;
+}
+div#obj3431  .multiple-choice-problem{
+	list-style-type: none;
+	visibility: hidden;
+}
+div#obj3431  .practicediv .choices{
+	padding:0;
+}
+/* div#obj3431 .practicediv .choices .choice-content {
+	margin-left: 6px;
+} */
+/* BOTTONI */
+div#obj3431 .quiz-buttons{
+	display: block;
+	position:relative;
+	z-index: 2;
+	bottom: 22px;
+	height: 22px;
+	width: 100%;
+	text-align: center;
+	font-family: "DDC_Uchen";
+	font-size: 30px;
+	color: #000000;
+}
+div#obj3431 .swiper-container .quiz-buttons{
+	display: inline-block;
+	position: relative;
+	bottom: 0px;
+	margin-top: 68px;
+	text-align: center;
+	height: 30px;
+}
+div#obj3431 button.quiz-button {
+	background: #ffffff; /* Old browsers */
+	background: -moz-linear-gradient(top, #ffffff 0%, #f2f2f2 100%); /* FF3.6+ */
+	background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffffff), color-stop(100%,#f2f2f2)); /* Chrome,Safari4+ */
+	background: -webkit-linear-gradient(top, #ffffff 0%,#f2f2f2 100%); /* Chrome10+,Safari5.1+ */
+	background: -o-linear-gradient(top, #ffffff 0%,#f2f2f2 100%); /* Opera 11.10+ */
+	background: -ms-linear-gradient(top, #ffffff 0%,#f2f2f2 100%); /* IE10+ */
+	background: linear-gradient(to bottom, #ffffff 0%,#f2f2f2 100%); /* W3C */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#f2f2f2',GradientType=0 ); /* IE6-9 */
+	border: 1px solid #979797;
+	border-radius: 6px;
+	font-family: "DDC_Uchen";
+	font-size: 30px;
+	color: #000000;
+}
+div#obj3431 .messaggio-finale {
+	width:80%;
+	margin:0 auto;
+	padding-top: 1em;
+	text-align: center;
+}
+div#obj3431 .conteggio-finale {
+	width: 100%;
+	text-align: center;
+	padding-top: 1.5em;
+	font-family: "DDC_Uchen";
+	font-size: 30px;
+	color: #000000;
+}
+div#obj3431 .finale-quiz-choice-right{
+	background-image : url("../../images/scquiz-check-right.png");
+	background-size: 22px 22px;
+	background-repeat:  no-repeat;
+	width: 22px;
+	height: 22px;
+}
+div#obj3431 .finale-quiz-choice-wrong{
+	background-image : url("../../images/scquiz-check-wrong.png");
+	background-size: 22px 22px;
+	background-repeat:  no-repeat;
+	width: 22px;
+	height: 22px;
+	margin-left: 20px;
+}
+div#obj3431 .finale-quiz-choice-missed{
+	background-image : url("../../images/scquiz-check-off.png");
+	background-size: 22px 22px;
+	background-repeat:  no-repeat;
+	width: 22px;
+	height: 22px;
+	margin-left: 20px;
+}
+div#obj3431 label.css-label{
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+div#obj3431 .arrow-left {
+	  background: url("../../images/scquiz-prev.png") no-repeat;
+	  background-size: 50px 50px;
+	  position: absolute;
+	  left: 5px;
+	  top: 50%;
+	  margin-top: -25px;
+	  width: 50px;
+	  height: 50px;
+	  z-index: 2;
+	  display: none;
+		cursor: pointer;
+}
+div#obj3431 .arrow-right {
+	  background: url("../../images/scquiz-next.png") no-repeat;
+	  background-size: 50px 50px;
+	  position: absolute;
+	  right: 5px;
+	  top: 50%;
+	  margin-top: -25px;
+	  width: 50px;
+	  height: 50px;
+	  z-index: 2;
+	  display: none;
+		cursor: pointer;
+}
+/* CHECKBOX UNCHECKED*/
+div#obj3431 input[type=checkbox].css-checkbox + label.css-label {
+	padding-left: calc(22px + 6px);
+	display: flex;
+	align-items: center;
+	background-repeat: no-repeat;
+	background-position-x: 0px;
+	background-position-y: 0px;
+	min-height: 22px;
+	/* line-height: 22px; */
+	vertical-align: top;
+	cursor: pointer;
+}
+div#obj3431 input[type=radio].css-checkbox + label.css-label {
+	padding-left: calc(22px + 6px);
+	display: flex;
+	align-items: center;
+	background-repeat: no-repeat;
+	background-position-x: 0px;
+	background-position-y: 0px;
+	min-height: 22px;
+	/* line-height: 22px; */
+	vertical-align: top;
+	cursor: pointer;
+}
+div#obj3431 .css-checkbox:focus-visible + label.css-label {
+	outline: 5px solid highlight;
+	/* outline: 5px solid -webkit-focus-ring-color; */
+}
+div#obj3431 input[type=checkbox].css-checkbox,
+div#obj3431 input[type=radio].css-checkbox{
+	/* display: none; */
+}
+/* esempio di personalizzazione del tipo di elenco*/
+div#obj3431 .multiple-choice-problem .choices li{
+  list-style-type:none;
+}
+
+/* CHECKBOX */
+div#obj3431 label.css-label.lb-checkbox{
+	background-image : url("../../images/scquiz-check-off.png");
+	background-size: 22px 22px;
+}
+div#obj3431 input[type=checkbox].css-checkbox:checked + label.css-label.lb-checkbox{
+	background-image : url("../../images/scquiz-check-on.png");
+	background-size: 22px 22px;
+}
+div#obj3431 .quiz-choice-wrong input[type=checkbox].css-checkbox + label.css-label.lb-checkbox{
+	background-image : url("../../images/scquiz-check-wrong.png");
+	background-size: 22px 22px;
+}
+div#obj3431 .quiz-choice-right input[type=checkbox].css-checkbox + label.css-label.lb-checkbox {
+	background-image : url("../../images/scquiz-check-right.png");
+	background-size: 22px 22px;
+}
+div#obj3431 .quiz-choice-missed input[type=checkbox].css-checkbox + label.css-label.lb-checkbox {
+	background-image : url("../../images/scquiz-check-missed.png");
+	background-size: 22px 22px;
+}
+
+/* RADIO */
+div#obj3431 label.css-label.lb-radio{
+	background-image : url("../../images/scquiz-radio-off.png");
+	background-size: 22px 22px;
+}
+div#obj3431 input[type=radio].css-checkbox:checked + label.css-label.lb-radio {
+	background-image : url("../../images/scquiz-radio-on.png");
+	background-size: 22px 22px;
+}
+div#obj3431 .quiz-choice-wrong input[type=radio].css-checkbox + label.css-label.lb-radio {
+	background-image : url("../../images/scquiz-radio-wrong.png");
+	background-size: 22px 22px;
+}
+div#obj3431 .quiz-choice-right input[type=radio].css-checkbox + label.css-label.lb-radio {
+	background-image : url("../../images/scquiz-radio-right.png");
+	background-size: 22px 22px;
+}
+div#obj3431 .quiz-choice-missed input[type=radio].css-checkbox + label.css-label.lb-radio {
+	background-image : url("../../images/scquiz-radio-missed.png");
+	background-size: 22px 22px;
+}
+/* IMAGES */
+div#obj3431 div.question p img {
+	max-width: 100%;
+}
+div#obj3431 span.choice-content img {
+	max-width: 100%;
+}
+/* FONTS */
+div#obj3431 div.question p {
+	font-family: "DDC_Uchen";
+	font-size: 30px;
+	color: #000000;
+}
+div#obj3431 span.choice-content {
+	font-family: "DDC_Uchen";
+	font-size: 30px;
+	color: #000000;
+}
+
+
+
+
+
+
+
+
+
+body {
+font-family: Lato, Arial, Helvetica, Sans-Serif;
+font-size: 20px;
+line-height: 1.2;
+color: #000000
+}
+p, h1, h2, h3, h4, h5, h6 { margin: 0px; padding: 0px; font-size: inherit; font-weight: inherit; line-height: inherit; }
+:link { color: #0A52A2; }
+:visited { color: #5B2599; }
+
+.SCPage {
+background-color: #FFFFFF
+}
